@@ -1,0 +1,5 @@
+Chowk Bazaar|3.5|14|Bus / CNG
+Agrabad|8.0|30|Bus / CNG
+Ekekhan|4.2|18|CNG
+Government City College (GC)|5.0|20|Bus / CNG
+Muradpur|6.2|24|Bus / CNG
